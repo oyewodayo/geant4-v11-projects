@@ -1,0 +1,4 @@
+/home/user/geant4-v11-projects/build/CMakeFiles/sim.dir
+/home/user/geant4-v11-projects/build/CMakeFiles/Projects.dir
+/home/user/geant4-v11-projects/build/CMakeFiles/edit_cache.dir
+/home/user/geant4-v11-projects/build/CMakeFiles/rebuild_cache.dir
